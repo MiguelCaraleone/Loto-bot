@@ -11,7 +11,7 @@ from aiogram.utils.keyboard import InlineKeyboardBuilder
 from aiogram.filters.callback_data import CallbackData
 
 # --- SOZLAMALAR ---
-TOKEN = os.getenv("BOT_TOKEN", "9237388648:AAGUuyXN-79BJqQzjHR9O-ngoRqGS5a6bOA")
+TOKEN = os.getenv("BOT_TOKEN", "9237388648:AAGYLJoYDr5WncIiyqKol72CtVSP6-U5AcQ")
 ADMIN_ID = int(os.getenv("ADMIN_ID", "1302845749"))
 DB_PATH = "loto_game.db"
 KARTA_RAQAMI = "9860 3501 4780 2176"
